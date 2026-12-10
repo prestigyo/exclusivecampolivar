@@ -15,6 +15,7 @@
   --olive-mid: #3D5C3E;
   --gold:      #C9A96E;
   --gold-pale: #E8D5B0;
+  --gold-ink:  #8A6A28; /* dorado oscuro legible para enlaces de texto sobre fondo claro (contraste AA) */
   --rent:      #4F6B4A;   /* green accent — identifies rental listings */
   --rent-dark: #3C5239;
   --ink:       #1A1A18;
@@ -72,7 +73,7 @@ img {
 }
 
 a {
-  color: var(--gold);
+  color: var(--gold-ink);
   text-decoration: none;
   transition: color 0.2s ease;
 }
@@ -216,6 +217,7 @@ strong {
 
 .bg-cream { background: var(--cream); }
 .bg-olive { background: var(--olive); color: var(--sand); }
+.bg-olive a:not(.btn) { color: var(--gold-pale); } /* enlaces en línea legibles sobre fondo oscuro */
 .bg-ink   { background: var(--ink); color: var(--cream); }
 .bg-white { background: var(--white); }
 
