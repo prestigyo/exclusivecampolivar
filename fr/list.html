@@ -78,14 +78,7 @@
   }
   </script>
 
-  <!-- Google Analytics 4 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XWB760J15B"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-XWB760J15B');
-  </script>
+  <!-- Google Analytics 4 se carga desde js/main.js solo tras el consentimiento de cookies (RGPD) -->
 </head>
 
 <body>
@@ -242,9 +235,9 @@
               <p><strong>Email</strong><a href="mailto:info@alcalahills.com">info@alcalahills.com</a></p>
             </div>
           </div>
-          <form class="form reveal" data-reveal style="--reveal-delay:140ms"
-                action="https://formspree.io/f/REPLACE_WITH_FORM_ID" method="POST">
-            <input type="hidden" name="subject" value="New property listing enquiry (FR)">
+          <form class="form reveal" data-reveal data-lead-form style="--reveal-delay:140ms">
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+            <input type="hidden" name="origen" value="Présentez votre bien [FR]">
             <div class="form__field">
               <label for="name">Nom complet</label>
               <input type="text" id="name" name="name" autocomplete="name" required>
@@ -262,6 +255,7 @@
               <textarea id="message" name="message" placeholder="Parlez-nous de votre bien à Campolivar — taille, chambres, et tout ce qui le rend spécial." required></textarea>
             </div>
             <button type="submit" class="btn btn--dark btn--block">Envoyer la Demande</button>
+            <p class="form__status" data-form-status role="status" aria-live="polite"></p>
             <p class="form__note">Nous répondons personnellement, généralement dans un jour ouvré.</p>
           </form>
         </div>
@@ -273,10 +267,10 @@
   <footer class="footer">
     <div class="container footer__inner">
       <p class="footer__copy">© <span data-year>2026</span> Alcalá Hills · Exclusive Campolivar. Tous droits réservés.</p>
-      <nav class="footer__links" aria-label="Legal">
-        <a href="#">Politique de Confidentialité</a>
-        <a href="#">Mentions Légales</a>
-        <a href="#">Cookies</a>
+      <nav class="footer__links" aria-label="Liens de pied de page">
+        <a href="privacy.html">Politique de Confidentialité</a>
+        <a href="legal.html">Mentions Légales</a>
+        <a href="cookies.html">Cookies</a>
       </nav>
     </div>
   </footer>
