@@ -344,6 +344,102 @@ strong {
 .nav--solid .nav__links a { color: var(--olive); }
 
 /* -----------------------------------------------------------------
+   5b. Mobile menu — round hamburger toggle (button injected by main.js)
+       Desktop: hidden, horizontal menu unchanged.
+       ≤900px: only the round button shows; links + languages drop
+       down in a solid panel when opened.
+   ----------------------------------------------------------------- */
+.nav__toggle {
+  display: none;                 /* shown only on small screens */
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: var(--olive);      /* solid, non-transparent */
+  color: var(--white);
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(44, 62, 45, 0.28);
+  transition: background 0.2s ease;
+}
+.nav__toggle:hover { background: var(--olive-mid); }
+.nav__toggle:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+/* Three bars drawn from one span + its pseudo-elements */
+.nav__toggle-bars { position: relative; }
+.nav__toggle-bars,
+.nav__toggle-bars::before,
+.nav__toggle-bars::after {
+  display: block;
+  width: 18px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition: transform 0.25s var(--ease-soft), opacity 0.2s ease, background 0.2s ease;
+}
+.nav__toggle-bars::before,
+.nav__toggle-bars::after { content: ""; position: absolute; left: 0; }
+.nav__toggle-bars::before { top: -6px; }
+.nav__toggle-bars::after  { top: 6px; }
+
+/* Open state → bars morph into an X */
+.nav.is-open .nav__toggle-bars { background: transparent; }
+.nav.is-open .nav__toggle-bars::before { transform: translateY(6px) rotate(45deg); }
+.nav.is-open .nav__toggle-bars::after  { transform: translateY(-6px) rotate(-45deg); }
+
+@media (max-width: 900px) {
+  .nav__toggle { display: inline-flex; }
+
+  /* Collapse the links + language switch into a dropdown panel */
+  .nav__right {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    right: var(--gutter);
+    min-width: 220px;
+    max-width: calc(100vw - 2 * var(--gutter));
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+    padding: 1.5rem 1.6rem;
+    background: var(--sand);
+    border: 1px solid rgba(201, 169, 110, 0.25);
+    border-radius: 14px;
+    box-shadow: 0 16px 40px rgba(44, 62, 45, 0.18);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: opacity 0.2s ease, transform 0.2s var(--ease-soft), visibility 0.2s;
+  }
+  .nav.is-open .nav__right {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  /* Links stack vertically; dark text on the light panel regardless of nav state */
+  .nav__links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.1rem;
+  }
+  .nav__links a,
+  .nav.is-scrolled .nav__links a,
+  .nav--solid .nav__links a { color: var(--olive); font-size: 0.95rem; }
+  .nav__links a::after { display: none; }
+
+  /* Language switch below the links, separated by a hairline */
+  .lang-switch {
+    width: 100%;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(201, 169, 110, 0.3);
+    font-size: 0.95rem;
+  }
+}
+
+/* -----------------------------------------------------------------
    6. Buttons
    ----------------------------------------------------------------- */
 .btn {
@@ -1414,10 +1510,6 @@ strong {
   :root {
     --section-pad: 4rem;
     --gutter: 1.5rem;
-  }
-
-  .nav__links {
-    display: none;        /* no hamburger for phase 1 */
   }
 
   .grid-2,
