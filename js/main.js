@@ -45,6 +45,77 @@
   }
 
   /* ---------------------------------------------------------------
+     1b. Mobile menu — round hamburger button (≤900px).
+         Injected here so the markup stays untouched on every page.
+         Collapses nav links + language switch into a dropdown panel.
+     --------------------------------------------------------------- */
+  function initMobileMenu() {
+    var nav = document.querySelector(".nav");
+    if (!nav) return;
+    var inner = nav.querySelector(".nav__inner");
+    if (!inner) return;
+
+    // Some pages put .nav__links straight in .nav__inner (no .nav__right
+    // wrapper and no language switch). Normalise so the panel works everywhere.
+    var right = nav.querySelector(".nav__right");
+    if (!right) {
+      var links = nav.querySelector(".nav__links");
+      if (!links) return;
+      right = document.createElement("div");
+      right.className = "nav__right";
+      links.parentNode.insertBefore(right, links);
+      right.appendChild(links);
+      var ls = nav.querySelector(".lang-switch");
+      if (ls) right.appendChild(ls);
+    }
+
+    var lang = (document.documentElement.lang || "en").slice(0, 2);
+    var LABELS = {
+      en: ["Open menu", "Close menu"],
+      es: ["Abrir menú", "Cerrar menú"],
+      fr: ["Ouvrir le menu", "Fermer le menu"],
+      nl: ["Menu openen", "Menu sluiten"]
+    };
+    var labels = LABELS[lang] || LABELS.en;
+
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "nav__toggle";
+    btn.setAttribute("aria-label", labels[0]);
+    btn.setAttribute("aria-expanded", "false");
+    btn.innerHTML = '<span class="nav__toggle-bars" aria-hidden="true"></span>';
+    inner.appendChild(btn);
+
+    function setOpen(open) {
+      nav.classList.toggle("is-open", open);
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.setAttribute("aria-label", open ? labels[1] : labels[0]);
+    }
+
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      setOpen(!nav.classList.contains("is-open"));
+    });
+
+    // Close after choosing a destination.
+    right.addEventListener("click", function (e) {
+      if (e.target.closest("a")) setOpen(false);
+    });
+
+    // Close when tapping outside the nav.
+    document.addEventListener("click", function (e) {
+      if (nav.classList.contains("is-open") && !nav.contains(e.target)) {
+        setOpen(false);
+      }
+    });
+
+    // Close on Escape.
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" || e.keyCode === 27) setOpen(false);
+    });
+  }
+
+  /* ---------------------------------------------------------------
      2. Scroll reveals — headings, cards, images, gold lines.
         One observer drives every [data-reveal] / .fade-img /
         .gold-line.is-draw element.
@@ -134,7 +205,46 @@
   }
 
   /* ---------------------------------------------------------------
-     5. Footer year
+     5. Language toggle — stub for phase 2 (EN/ES).
+        Reads/writes a preference; real string-swapping lands later.
+     --------------------------------------------------------------- */
+  function initLangToggle() {
+    var toggle = document.querySelector("[data-lang-toggle]");
+    if (!toggle) return;
+
+    var stored = null;
+    try {
+      stored = window.localStorage.getItem("ah-lang");
+    } catch (e) {
+      /* storage unavailable — ignore */
+    }
+    var current = stored || document.documentElement.lang || "es";
+
+    function reflect() {
+      toggle.setAttribute("data-lang", current);
+      toggle.setAttribute(
+        "aria-label",
+        current === "es" ? "Cambiar idioma a inglés" : "Switch language to Spanish"
+      );
+    }
+
+    toggle.addEventListener("click", function (e) {
+      e.preventDefault();
+      current = current === "es" ? "en" : "es";
+      try {
+        window.localStorage.setItem("ah-lang", current);
+      } catch (err) {
+        /* ignore */
+      }
+      reflect();
+      // Phase 2: swap page strings / route to /en/ here.
+    });
+
+    reflect();
+  }
+
+  /* ---------------------------------------------------------------
+     6. Footer year
      --------------------------------------------------------------- */
   function initYear() {
     var el = document.querySelector("[data-year]");
@@ -142,7 +252,7 @@
   }
 
   /* ---------------------------------------------------------------
-     6. Cookie consent (RGPD) — Google Analytics loads only on accept.
+     7. Cookie consent (RGPD) — Google Analytics loads only on accept.
         Choice stored in localStorage under "ah-cookie-consent".
      --------------------------------------------------------------- */
   var GA_ID = "G-XWB760J15B";
@@ -234,7 +344,7 @@
   }
 
   /* ---------------------------------------------------------------
-     7. Lead forms — submit to the Google Apps Script web app.
+     8. Lead forms — submit to the Google Apps Script web app.
         Same pattern as the Graó project: POST JSON as text/plain with
         mode:"no-cors" (no preflight, opaque response → if fetch doesn't
         throw, we treat it as delivered). The Apps Script writes the row
@@ -308,9 +418,11 @@
   /* --------------------------------------------------------------- */
   function init() {
     initNav();
+    initMobileMenu();
     initReveals();
     initHero();
     initParallax();
+    initLangToggle();
     initYear();
     initCookieConsent();
     initLeadForms();
