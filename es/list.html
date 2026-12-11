@@ -221,69 +221,90 @@
       </div>
     </section>
     
-    <!-- SECCIÓN: ALCANCE REAL Y AUDIENCIA (DATOS VERIFICADOS) -->
-    <section class="editorial-section" aria-labelledby="alcance-real">
+    <!-- ALCANCE REAL Y AUDIENCIA -->
+    <section class="section" aria-labelledby="alcance-real">
+      <style>
+        .stat-card__num {
+          display: block;
+          font-family: 'Cormorant Garamond', Georgia, serif;
+          font-size: clamp(2.25rem, 3.5vw, 3rem);
+          font-weight: 400;
+          line-height: 1.05;
+          color: var(--olive, #2c3528);
+          margin: 0.35rem 0 0.75rem;
+        }
+        .audience-box {
+          margin-top: 3rem;
+          padding-top: 2.5rem;
+          border-top: 1px solid rgba(184, 151, 90, 0.35);
+        }
+        .data-footnote {
+          margin-top: 1.5rem;
+          font-size: 0.85rem;
+          opacity: 0.75;
+        }
+      </style>
+
       <div class="container">
-        <span class="eyebrow">Visibilidad Verificada</span>
-        <h2 id="alcance-real">Datos reales, no promesas de portal</h2>
-        <p class="lead">
-          No competimos en volumen contra los portales masivos; competimos en precisión. 
-          Durante los últimos seis meses, nuestra guía ha conectado Campolivar directamente con compradores 
-          internacionales y nacionales que buscan exactamente esta dirección.
-        </p>
-    
-        <!-- Indicadores clave (Google Search Console: Jun – Dic 2026) -->
-        <div class="metrics-grid">
-          <div class="metric-card">
-            <span class="metric-number">+5.390</span>
-            <span class="metric-label">Impresiones orgánicas</span>
-            <p class="metric-detail">
-              Apariciones directas en resultados de búsqueda de Google para consultas especializadas sobre Campolivar y Godella.
-            </p>
-          </div>
-    
-          <div class="metric-card">
-            <span class="metric-number">94</span>
-            <span class="metric-label">Países alcanzados</span>
-            <p class="metric-detail">
-              Más del 73 % de nuestra visibilidad proviene del extranjero, liderada por Reino Unido, Estados Unidos, Bélgica, Países Bajos, Australia y Francia.
-            </p>
-          </div>
-    
-          <div class="metric-card">
-            <span class="metric-number">3 Idiomas</span>
-            <span class="metric-label">Posicionamiento multilingüe</span>
-            <p class="metric-detail">
-              Captamos búsquedas activas de compra en inglés (<em>"property for sale in Campolivar"</em>), neerlandés (<em>"villa kopen Campolivar"</em>) y español.
-            </p>
-          </div>
-    
-          <div class="metric-card">
-            <span class="metric-number">Discover</span>
-            <span class="metric-label">Presencia editorial en Google</span>
-            <p class="metric-detail">
-              Nuestras guías del barrio aparecen recomendadas en Google Discover junto a los principales portales inmobiliarios nacionales.
-            </p>
-          </div>
-        </div>
-    
-        <!-- Desglose de intención de búsqueda -->
-        <div class="audience-breakdown">
-          <h3>¿Quién está buscando tu propiedad aquí?</h3>
-          <ul>
-            <li>
-              <strong>Comprador europeo en traslado o segunda residencia:</strong> Fuerte tracción orgánica en mercados de alto poder adquisitivo como Reino Unido (1.003 impresiones), Bélgica (531), Países Bajos (529) y Francia (con posición media en el Top 5 de Google).
-            </li>
-            <li>
-              <strong>Demanda norteamericana e internacional:</strong> Estados Unidos es nuestro segundo mercado global (872 impresiones), impulsado por búsquedas de villas de lujo en Valencia.
-            </li>
-            <li>
-              <strong>Tráfico 100 % filtrado por intención:</strong> El 52 % de las visitas llegan desde dispositivos móviles en fase de exploración activa de zona, colegios y entorno.
-            </li>
-          </ul>
-          <p class="data-footnote">
-            * Datos verificados mediante Google Search Console (periodo junio – diciembre 2026). Sin tráfico comprado ni métricas artificiales.
+        <div class="section-head section-head--center">
+          <hr class="gold-line is-draw" data-reveal aria-hidden="true">
+          <span class="eyebrow">Visibilidad Verificada</span>
+          <h2 id="alcance-real" class="reveal" data-reveal>Datos reales, no promesas de portal</h2>
+          <p class="reveal" data-reveal style="--reveal-delay:120ms; max-width:62ch; margin:1rem auto 0">
+            No competimos en volumen contra los portales masivos; competimos en precisión. Durante los últimos seis meses, nuestra guía ha conectado Campolivar directamente con compradores internacionales y nacionales que buscan exactamente esta dirección.
           </p>
+        </div>
+
+        <!-- Indicadores clave (4 columnas usando tus clases existentes) -->
+        <div class="grid-2" style="margin-top:2.5rem; gap:1.5rem">
+          <article class="pillar reveal" data-reveal style="--reveal-delay:0ms">
+            <span class="pillar__num">01 · Búsqueda Orgánica</span>
+            <span class="stat-card__num">+5.390</span>
+            <h3>Impresiones en Google</h3>
+            <p>Apariciones directas en resultados de búsqueda para consultas especializadas de compra y estilo de vida sobre Campolivar y Godella.</p>
+          </article>
+
+          <article class="pillar reveal" data-reveal style="--reveal-delay:100ms">
+            <span class="pillar__num">02 · Alcance Global</span>
+            <span class="stat-card__num">94 países</span>
+            <h3>Más del 73 % de visibilidad internacional</h3>
+            <p>Audiencia liderada por Reino Unido, Estados Unidos, Bélgica, Países Bajos, Australia y Francia, además del mercado nacional.</p>
+          </article>
+
+          <article class="pillar reveal" data-reveal style="--reveal-delay:200ms">
+            <span class="pillar__num">03 · Idiomas Activos</span>
+            <span class="stat-card__num">EN · ES · FR</span>
+            <h3>Posicionamiento multilingüe</h3>
+            <p>Captamos búsquedas activas de compra en inglés (<em>«property for sale in Campolivar»</em>), neerlandés (<em>«villa kopen Campolivar»</em>) y español.</p>
+          </article>
+
+          <article class="pillar reveal" data-reveal style="--reveal-delay:300ms">
+            <span class="pillar__num">04 · Autoridad Editorial</span>
+            <span class="stat-card__num">Discover</span>
+            <h3>Recomendados por Google</h3>
+            <p>Nuestras guías del barrio aparecen seleccionadas en el feed editorial de Google Discover junto a los principales portales nacionales.</p>
+          </article>
+        </div>
+
+        <!-- Desglose de intención de búsqueda usando tu clase .benefits -->
+        <div class="audience-box grid-2">
+          <div class="reveal" data-reveal>
+            <span class="eyebrow">Perfil de Demanda</span>
+            <h3 style="margin-top:0.5rem">¿Quién está buscando tu propiedad aquí?</h3>
+            <p style="margin-top:1rem">
+              Cada consulta registrada refleja un interés específico en la zona norte de Valencia, lejos del tráfico curioso de los agregadores generalistas.
+            </p>
+            <p class="data-footnote">
+              * Métricas verificadas en Google Search Console (junio – diciembre 2026). Sin tráfico comprado ni cifras artificiales.
+            </p>
+          </div>
+          <div class="reveal" data-reveal style="--reveal-delay:120ms">
+            <ul class="benefits" style="margin-top:0">
+              <li><strong>Comprador europeo en traslado:</strong> Fuerte tracción orgánica en Reino Unido (1.003 impresiones), Bélgica (531), Países Bajos (529) y Francia (posición media en el Top 5 de Google).</li>
+              <li><strong>Demanda norteamericana:</strong> Estados Unidos es el segundo mercado internacional (872 impresiones) en búsquedas de villas de lujo en Valencia.</li>
+              <li><strong>Exploración móvil cualificada:</strong> El 52 % de las visitas llegan desde smartphone durante la fase activa de investigación de entorno y colegios internacionales.</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
