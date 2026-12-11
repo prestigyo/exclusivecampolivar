@@ -540,6 +540,11 @@ strong {
   margin-top: 0.5rem;
 }
 
+/* Stats reused on a light (cream) section — e.g. Strategic location */
+.bg-cream .stat__value { color: var(--olive); }
+.bg-cream .stat__label { color: var(--ink-soft); }
+.bg-cream .stat { border-left-color: rgba(44, 62, 45, 0.12); }
+
 /* -----------------------------------------------------------------
    9. Image stack (neighbourhood intro)
    ----------------------------------------------------------------- */
