@@ -312,8 +312,43 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://exclusivecampolivar.com/rocafort.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://exclusivecampolivar.com/rocafort.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://exclusivecampolivar.com/es/rocafort.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://exclusivecampolivar.com/fr/rocafort.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://exclusivecampolivar.com/nl/rocafort.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://exclusivecampolivar.com/rocafort.html"/>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://exclusivecampolivar.com/es/rocafort.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://exclusivecampolivar.com/rocafort.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://exclusivecampolivar.com/es/rocafort.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://exclusivecampolivar.com/fr/rocafort.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://exclusivecampolivar.com/nl/rocafort.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://exclusivecampolivar.com/rocafort.html"/>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://exclusivecampolivar.com/fr/rocafort.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://exclusivecampolivar.com/rocafort.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://exclusivecampolivar.com/es/rocafort.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://exclusivecampolivar.com/fr/rocafort.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://exclusivecampolivar.com/nl/rocafort.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://exclusivecampolivar.com/rocafort.html"/>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://exclusivecampolivar.com/nl/rocafort.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://exclusivecampolivar.com/rocafort.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://exclusivecampolivar.com/es/rocafort.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://exclusivecampolivar.com/fr/rocafort.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://exclusivecampolivar.com/nl/rocafort.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://exclusivecampolivar.com/rocafort.html"/>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
