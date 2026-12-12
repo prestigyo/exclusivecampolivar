@@ -1,0 +1,31 @@
+# Exclusive Campolivar · Alcalá Hills
+
+> A curated editorial guide to Campolivar, Godella (Valencia, Spain) — one of Valencia's most exclusive low-density residential enclaves — and a direct contact channel for owners and buyers of villas and homes in the area. Published by Alcalá Hills.
+
+Campolivar is a prestigious residential area in the municipality of Godella, about 15 minutes north of the city of Valencia. It lies at the heart of the "golden triangle" of Godella, Santa Bárbara and Rocafort: tree-lined avenues, large private plots, very low building density, international schools nearby, and quick access to the city, the airport and the Mediterranean beaches. This website is an editorial guide to the area and its lifestyle, and a point of contact for presenting a property for sale or rent. It is not a high-volume listings portal — it deliberately covers a small, carefully selected number of properties.
+
+The primary market language is Spanish (the most detailed content lives under /es/). English (/), French (/fr/) and Dutch (/nl/) versions also exist.
+
+## Area guides (Spanish — most detailed content)
+- [La Zona — the golden triangle](https://exclusivecampolivar.com/es/la-zona.html): overview of Campolivar, Godella, Santa Bárbara and Rocafort, with an interactive map of the area.
+- [Vivir en Godella](https://exclusivecampolivar.com/es/godella.html): neighbourhood guide to Godella — art, quality of life, schools, services and connections.
+- [Urbanización Santa Bárbara](https://exclusivecampolivar.com/es/santa-barbara.html): residential guide to the Santa Bárbara enclave.
+- [Vivir en Rocafort](https://exclusivecampolivar.com/es/rocafort.html): residential guide to the town of Rocafort.
+- [El Barrio / The neighbourhood](https://exclusivecampolivar.com/es/neighbourhood.html): why Campolivar is considered Valencia's finest residential enclave.
+
+## Properties
+- [Properties for sale](https://exclusivecampolivar.com/properties.html): luxury villas and homes for sale in the Campolivar area (Godella, Valencia).
+- [Properties for rent](https://exclusivecampolivar.com/rentals.html): current rentals available in the Campolivar area.
+- [Present your property](https://exclusivecampolivar.com/present-your-property-in-the-campolivar-area.html): for owners who want to sell or rent a property in Campolivar.
+
+## Language home pages
+- [English](https://exclusivecampolivar.com/)
+- [Español](https://exclusivecampolivar.com/es/)
+- [Français](https://exclusivecampolivar.com/fr/)
+- [Nederlands](https://exclusivecampolivar.com/nl/)
+
+## Optional
+- [Sitemap](https://exclusivecampolivar.com/sitemap.xml): full list of indexable pages across all languages.
+- [Privacy policy](https://exclusivecampolivar.com/privacy.html)
+- [Legal notice](https://exclusivecampolivar.com/legal.html)
+- [Cookie policy](https://exclusivecampolivar.com/cookies.html)
