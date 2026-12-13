@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary meta -->
+  <title>Het gebied — De Gouden Driehoek van Valencia (Campolivar, Godella, Santa Bárbara, Rocafort) | Alcalá Hills</title>
+  <meta name="description" content="De kaart van de gouden residentiële driehoek van Valencia: Campolivar, Santa Bárbara en Rocafort, met Godella als toegangspoort. Ontdek elke zone en de levensstijl die ze delen, op 15 minuten van de stad.">
+  <meta name="keywords" content="gouden driehoek valencia, campolivar godella santa barbara rocafort, luxe woonwijken valencia, kaart campolivar, wonen ten noorden van valencia">
+  <link rel="canonical" href="https://exclusivecampolivar.com/nl/la-zona.html">
+  <link rel="alternate" hreflang="en" href="https://exclusivecampolivar.com/la-zona.html">
+  <link rel="alternate" hreflang="es" href="https://exclusivecampolivar.com/es/la-zona.html">
+  <link rel="alternate" hreflang="fr" href="https://exclusivecampolivar.com/fr/la-zona.html">
+  <link rel="alternate" hreflang="nl" href="https://exclusivecampolivar.com/nl/la-zona.html">
+  <link rel="alternate" hreflang="x-default" href="https://exclusivecampolivar.com/la-zona.html">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="Alcalá Hills">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Exclusive Campolivar · Alcalá Hills">
+  <meta property="og:title" content="Het gebied — De Gouden Driehoek van Valencia">
+  <meta property="og:description" content="Campolivar, Santa Bárbara en Rocafort, met Godella als toegangspoort. Ontdek de interactieve kaart van de meest exclusieve woonwijken ten noorden van Valencia.">
+  <meta property="og:url" content="https://exclusivecampolivar.com/nl/la-zona.html">
+  <meta property="og:image" content="https://exclusivecampolivar.com/assets/og-campolivar.jpg">
+  <meta property="og:image:alt" content="Kaart van de gouden residentiële driehoek van Valencia: Campolivar, Santa Bárbara, Rocafort en Godella.">
+  <meta property="og:locale" content="nl_NL">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Het gebied — De Gouden Driehoek van Valencia">
+  <meta name="twitter:description" content="Interactieve kaart van Campolivar, Santa Bárbara, Rocafort en Godella — de meest exclusieve woonwijken ten noorden van Valencia.">
+  <meta name="twitter:image" content="https://exclusivecampolivar.com/assets/og-campolivar.jpg">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/styles.css">
+
+  <!-- Schema.org structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": "https://exclusivecampolivar.com/nl/la-zona.html#page",
+    "name": "Het gebied — De gouden driehoek van Valencia",
+    "description": "Een gids voor de woonwijken die de gouden driehoek ten noorden van Valencia vormen: Campolivar, Santa Bárbara en Rocafort, met Godella als toegangspoort.",
+    "inLanguage": "nl",
+    "url": "https://exclusivecampolivar.com/nl/la-zona.html",
+    "hasPart": [
+      { "@type": "Place", "name": "Campolivar", "url": "https://exclusivecampolivar.com/nl/neighbourhood.html" },
+      { "@type": "Place", "name": "Godella", "url": "https://exclusivecampolivar.com/nl/godella.html" },
+      { "@type": "Place", "name": "Urbanisatie Santa Bárbara", "url": "https://exclusivecampolivar.com/es/santa-barbara.html" },
+      { "@type": "Place", "name": "Rocafort", "url": "https://exclusivecampolivar.com/nl/rocafort.html" }
+    ]
+  }
+  </script>
+
+  <!-- Google Analytics 4 wordt pas na cookie-toestemming geladen vanuit js/main.js (AVG) -->
+
+  <style>
+    /* ===== Interactieve kaart "Het gebied" (scoped) ===== */
+    .zona-map-wrap{
+      max-width:960px; margin:2.5rem auto 0;
+      background:var(--sand);
+      border:1px solid var(--cream);
+      border-radius:14px;
+      padding:clamp(0.75rem,2vw,1.5rem);
+      box-shadow:0 20px 60px -40px rgba(26,26,24,0.5);
+    }
+    .zona-map{ display:block; width:100%; height:auto; }
+    .zona-map text{ font-family:'Inter',sans-serif; }
+
+    .zona-map .road{ fill:none; stroke:var(--gold); stroke-width:2; stroke-dasharray:2 7; stroke-linecap:round; opacity:.65; }
+    .zona-map .tri{ fill:rgba(201,169,110,0.12); stroke:var(--gold); stroke-width:1.5; stroke-dasharray:6 6; }
+    .zona-map .tri-label{ fill:var(--gold); font-size:13px; letter-spacing:.28em; font-weight:500; text-transform:uppercase; }
+
+    .zona-map a.zona{ cursor:pointer; }
+    .zona-map a.zona .node-dot{
+      fill:#fff; stroke:var(--gold); stroke-width:2.5;
+      transition:fill .25s ease, stroke-width .25s ease, r .25s ease;
+    }
+    .zona-map a.zona .node-name{ fill:var(--ink); font-size:19px; font-weight:500; }
+    .zona-map a.zona .node-sub{ fill:var(--gold); font-size:12px; letter-spacing:.12em; text-transform:uppercase; }
+    .zona-map a.zona:hover .node-dot,
+    .zona-map a.zona:focus-visible .node-dot{ fill:var(--gold-pale); stroke-width:4; }
+    .zona-map a.zona:hover .node-name,
+    .zona-map a.zona:focus-visible .node-name{ fill:var(--olive); text-decoration:underline; text-underline-offset:3px; }
+    .zona-map a.zona:focus-visible{ outline:none; }
+
+    .zona-map .city-dot{ fill:var(--olive); }
+    .zona-map .city-ring{ fill:none; stroke:var(--olive); stroke-width:1.2; opacity:.5; }
+    .zona-map .city-name{ fill:var(--olive); font-size:17px; font-weight:500; }
+    .zona-map .city-sub{ fill:var(--rent); font-size:12px; letter-spacing:.1em; }
+
+    .zona-caption{ text-align:center; color:var(--ink); opacity:.6; font-size:.82rem; margin:.9rem auto 0; max-width:60ch; }
+
+    /* Zonekaarten (fallback + mobiel + SEO) */
+    .zona-cards{
+      display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:1.25rem; margin-top:3rem;
+    }
+    .zona-card{
+      background:#fff; border:1px solid var(--cream); border-radius:12px;
+      padding:1.5rem 1.5rem 1.65rem; transition:transform .25s ease, box-shadow .25s ease;
+    }
+    .zona-card:hover{ transform:translateY(-4px); box-shadow:0 22px 50px -34px rgba(26,26,24,0.55); }
+    .zona-card .zona-card__role{ color:var(--gold); font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; }
+    .zona-card h3{ margin:.35rem 0 .6rem; }
+    .zona-card p{ font-size:.95rem; margin:0 0 1.1rem; }
+  </style>
+</head>
+
+<body>
+  <!-- NAV -->
+  <nav class="nav nav--solid" aria-label="Primary">
+    <div class="container nav__inner">
+      <a class="nav__logo" href="index.html">
+        Alcalá Hills
+        <span>Exclusive Campolivar</span>
+      </a>
+      <div class="nav__right">
+        <ul class="nav__links">
+          <li><a href="neighbourhood.html">De buurt</a></li>
+          <li><a href="properties.html">Woningen</a></li>
+          <li><a href="presenteer-uw-woning-in-de-omgeving-van-campolivar.html">Presenteer uw woning</a></li>
+          <li><a href="presenteer-uw-woning-in-de-omgeving-van-campolivar.html#contact">Contact</a></li>
+        </ul>
+        <div class="lang-switch">
+          <a href="../la-zona.html">EN</a><span>/</span>
+          <a href="../es/la-zona.html">ES</a><span>/</span>
+          <a href="../fr/la-zona.html">FR</a><span>/</span>
+          <a class="is-active" href="la-zona.html" aria-current="true">NL</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEAD -->
+  <header class="page-head">
+    <div class="container">
+      <hr class="gold-line" aria-hidden="true">
+      <span class="eyebrow">Het gebied</span>
+      <h1>De gouden driehoek van Valencia</h1>
+      <p class="page-head__sub">Drie adressen die dezelfde lucht, scholen en clubs delen —Campolivar, Santa Bárbara en Rocafort— met Godella als toegangspoort. Op vijftien minuten van de stad, één gedeelde levensstijl. Tik op elke zone om die te ontdekken.</p>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+
+      <!-- INTERACTIEVE KAART -->
+      <div class="zona-map-wrap reveal" data-reveal>
+        <svg class="zona-map" viewBox="0 0 960 600" role="group"
+             aria-label="Interactieve kaart van de gouden driehoek: Campolivar, Santa Bárbara, Rocafort en Godella, bij Valencia.">
+
+          <!-- Gouden driehoek: Campolivar – Santa Bárbara – Rocafort -->
+          <polygon class="tri" points="215,250 510,135 615,360"></polygon>
+          <text class="tri-label" x="450" y="250" text-anchor="middle">De gouden driehoek</text>
+
+          <!-- Wegen: Valencia → Godella (de poort) → Campolivar -->
+          <path class="road" d="M 825 545 Q 540 545 250 470"></path>
+          <path class="road" d="M 250 470 L 215 250"></path>
+
+          <!-- Valencia (stad, niet gelinkt) -->
+          <g class="city">
+            <circle class="city-dot" cx="825" cy="545" r="9"></circle>
+            <circle class="city-ring" cx="825" cy="545" r="17"></circle>
+            <text class="city-name" x="825" y="580" text-anchor="middle">Valencia</text>
+            <text class="city-sub" x="825" y="598" text-anchor="middle">op ~15 min</text>
+          </g>
+
+          <!-- Campolivar (top / het hart) -->
+          <a class="zona" href="neighbourhood.html" aria-label="Gids van Campolivar">
+            <title>Campolivar — het hart</title>
+            <circle class="node-dot" cx="215" cy="250" r="22"></circle>
+            <text class="node-name" x="215" y="203" text-anchor="middle">Campolivar</text>
+            <text class="node-sub" x="215" y="221" text-anchor="middle">Het hart</text>
+          </a>
+
+          <!-- Santa Bárbara -->
+          <a class="zona" href="../es/santa-barbara.html" aria-label="Gids van de urbanisatie Santa Bárbara">
+            <title>Santa Bárbara — het meest besloten</title>
+            <circle class="node-dot" cx="510" cy="135" r="19"></circle>
+            <text class="node-name" x="510" y="95" text-anchor="middle">Santa Bárbara</text>
+            <text class="node-sub" x="510" y="113" text-anchor="middle">Het meest besloten</text>
+          </a>
+
+          <!-- Rocafort -->
+          <a class="zona" href="rocafort.html" aria-label="Gids van Rocafort">
+            <title>Rocafort — historie en metro</title>
+            <circle class="node-dot" cx="615" cy="360" r="19"></circle>
+            <text class="node-name" x="615" y="322" text-anchor="middle">Rocafort</text>
+            <text class="node-sub" x="615" y="340" text-anchor="middle">Historie + metro</text>
+          </a>
+
+          <!-- Godella (de poort) -->
+          <a class="zona" href="godella.html" aria-label="Gids van Godella">
+            <title>Godella — de poort</title>
+            <circle class="node-dot" cx="250" cy="470" r="21"></circle>
+            <text class="node-name" x="250" y="512" text-anchor="middle">Godella</text>
+            <text class="node-sub" x="250" y="530" text-anchor="middle">De poort</text>
+          </a>
+
+        </svg>
+        <p class="zona-caption">Schematische kaart, niet op schaal. Tik of klik op elke zone om de gids te openen.</p>
+      </div>
+
+      <!-- ZONEKAARTEN -->
+      <div class="zona-cards">
+        <article class="zona-card reveal" data-reveal>
+          <span class="zona-card__role">Het hart</span>
+          <h3>Campolivar</h3>
+          <p>De urbanisatie van baronnale oorsprong op de heuvel: grote percelen, dennenbos en het meest gewilde adres ten noorden van Valencia.</p>
+          <a class="link-arrow" href="neighbourhood.html">Gids van Campolivar</a>
+        </article>
+        <article class="zona-card reveal" data-reveal style="--reveal-delay:80ms">
+          <span class="zona-card__role">Het meest besloten</span>
+          <h3>Santa Bárbara</h3>
+          <p>Villa's op grote percelen tussen de pijnbomen, een eigen country club en bijna absolute privacy.</p>
+          <a class="link-arrow" href="../es/santa-barbara.html">Urbanisatie Santa Bárbara</a>
+        </article>
+        <article class="zona-card reveal" data-reveal style="--reveal-delay:160ms">
+          <span class="zona-card__role">Historie + metro</span>
+          <h3>Rocafort</h3>
+          <p>De historische toevlucht van de Valenciaanse elite, met een directe metro naar het centrum en internationale scholen op een steenworp afstand.</p>
+          <a class="link-arrow" href="rocafort.html">Wonen in Rocafort</a>
+        </article>
+        <article class="zona-card reveal" data-reveal style="--reveal-delay:240ms">
+          <span class="zona-card__role">De poort</span>
+          <h3>Godella</h3>
+          <p>De gemeente die toegang geeft tot de levensstijl van de driehoek: kunst, voorzieningen en dorpsleven dicht bij de stad.</p>
+          <a class="link-arrow" href="godella.html">Wonen in Godella</a>
+        </article>
+      </div>
+
+      <!-- CTA -->
+      <div class="section-head section-head--center" style="margin-top:3.5rem">
+        <hr class="gold-line is-draw" data-reveal aria-hidden="true">
+        <span class="eyebrow">Past deze zone bij u?</span>
+        <h2 class="reveal" data-reveal>Vind uw thuis in de gouden driehoek</h2>
+        <div class="reveal" data-reveal style="--reveal-delay:120ms; display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; margin-top:1.5rem">
+          <a class="btn btn--dark" href="properties.html">Bekijk Woningen</a>
+          <a class="btn btn--primary" href="presenteer-uw-woning-in-de-omgeving-van-campolivar.html">Presenteer uw woning</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© <span data-year>2026</span> Alcalá Hills · Exclusive Campolivar. Alle rechten voorbehouden.</p>
+      <nav class="footer__links" aria-label="Juridisch">
+        <a href="../privacy.html">Privacybeleid</a>
+        <a href="../legal.html">Juridische mededeling</a>
+        <a href="../cookies.html">Cookies</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
