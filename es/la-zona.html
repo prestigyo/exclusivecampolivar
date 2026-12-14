@@ -105,6 +105,7 @@
       gap:1.25rem; margin-top:3rem;
     }
     .zona-card{
+      display:block; text-decoration:none; color:inherit;
       background:#fff; border:1px solid var(--cream); border-radius:12px;
       padding:1.5rem 1.5rem 1.65rem; transition:transform .25s ease, box-shadow .25s ease;
     }
@@ -112,6 +113,9 @@
     .zona-card .zona-card__role{ color:var(--gold); font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; }
     .zona-card h3{ margin:.35rem 0 .6rem; }
     .zona-card p{ font-size:.95rem; margin:0 0 1.1rem; }
+    .zona-card .link-arrow{ color:var(--gold-ink); font-weight:600; }
+    .zona-card:hover .link-arrow::after{ margin-left:.25rem; }
+    .zona-card:focus-visible{ outline:2px solid var(--gold); outline-offset:3px; }
   </style>
 </head>
 
@@ -212,30 +216,30 @@
 
       <!-- TARJETAS DE ZONA -->
       <div class="zona-cards">
-        <article class="zona-card reveal" data-reveal>
+        <a class="zona-card reveal" data-reveal href="neighbourhood.html">
           <span class="zona-card__role">El corazón</span>
           <h3>Campolivar</h3>
           <p>La urbanización de origen baronial sobre la colina: grandes parcelas, pinar y la dirección más deseada del norte de Valencia.</p>
-          <a class="link-arrow" href="neighbourhood.html">Guía de Campolivar</a>
-        </article>
-        <article class="zona-card reveal" data-reveal style="--reveal-delay:80ms">
+          <span class="link-arrow">Guía de Campolivar</span>
+        </a>
+        <a class="zona-card reveal" data-reveal style="--reveal-delay:80ms" href="santa-barbara.html">
           <span class="zona-card__role">Lo más reservado</span>
           <h3>Santa Bárbara</h3>
           <p>Villas sobre grandes parcelas entre pinos, su propio Club de Campo y una privacidad casi absoluta.</p>
-          <a class="link-arrow" href="santa-barbara.html">Urbanización Santa Bárbara</a>
-        </article>
-        <article class="zona-card reveal" data-reveal style="--reveal-delay:160ms">
+          <span class="link-arrow">Urbanización Santa Bárbara</span>
+        </a>
+        <a class="zona-card reveal" data-reveal style="--reveal-delay:160ms" href="rocafort.html">
           <span class="zona-card__role">Historia y metro</span>
           <h3>Rocafort</h3>
           <p>El refugio histórico de la élite valenciana, con metro directo al centro y colegios internacionales a un paso.</p>
-          <a class="link-arrow" href="rocafort.html">Vivir en Rocafort</a>
-        </article>
-        <article class="zona-card reveal" data-reveal style="--reveal-delay:240ms">
+          <span class="link-arrow">Vivir en Rocafort</span>
+        </a>
+        <a class="zona-card reveal" data-reveal style="--reveal-delay:240ms" href="godella.html">
           <span class="zona-card__role">La puerta</span>
           <h3>Godella</h3>
           <p>El municipio que da acceso al estilo de vida del triángulo: arte, servicios y vida de pueblo cerca de la ciudad.</p>
-          <a class="link-arrow" href="godella.html">Vivir en Godella</a>
-        </article>
+          <span class="link-arrow">Vivir en Godella</span>
+        </a>
       </div>
 
       <!-- CTA -->
