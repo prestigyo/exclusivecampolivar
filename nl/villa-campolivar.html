@@ -182,27 +182,6 @@
       </div>
     </section>
 
-    <!-- GALERIE -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head" style="margin-bottom:2rem">
-          <hr class="gold-line is-draw" data-reveal aria-hidden="true">
-          <span class="eyebrow">Fotogalerij</span>
-          <h2 class="reveal" data-reveal>De woning in detail</h2>
-        </div>
-        <div class="carousel reveal" data-reveal>
-          <div class="carousel__stage" id="carStage">
-            <img id="carA" src="" alt="Foto van de villa in Campolivar" style="opacity:1">
-            <img id="carB" src="" alt="Foto van de villa in Campolivar" style="opacity:0">
-            <div class="carousel__counter" id="carCounter">1 / 1</div>
-            <button class="carousel__btn prev" id="carPrev" aria-label="Vorige"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
-            <button class="carousel__btn next" id="carNext" aria-label="Volgende"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></button>
-          </div>
-          <div class="carousel__thumbs" id="carThumbs"></div>
-        </div>
-      </div>
-    </section>
-
     <!-- VIDÉO -->
     <section class="section bg-olive">
       <div class="container">
@@ -444,27 +423,11 @@
   <script src="../js/main.js" defer></script>
   <script>
   (function(){
-    var FOTOS = ['1-GSh0hdWI-Mcp_ZIplUDw0KUe7b4-Mya','1aiatudRHxVE3KUN9YX82UTs2l3Ttr2kL','1-1pfRdd_0KVFhZtuJHBIWunVLwwXkxbY','18ZwhaSisgfVLK-O3nb8fVL58PnvPiX-t','1pDmMeAQIH4uxLKzEMSbAcPBIn7hu3zHv','16ZlvKPZWbo7JCkPg3wpF5zShZEGoWytN','1C77hLaJ9eIY1BD5ur0QO5nq9Ix1q7YmU','1yXzAKJoH5lvWKBX0Y9jqsU8OpN098XDK','12rcsovAPQHFWB9Q-s-m54qKjor4RjQkz','1ZPxC9zHFZs5UDEHoAMBCMZU3m03bAffl','1tBQdJKmL36gP-dEmPNdlA6APzxn97PUY','1MK6F4uLKDKTmVPUYE0b1X5opH0fXLQps','1r-ZwFzE84Hs5DHfEK6A85nKtryFCB0c3','1XSrxHuxPC-i3Ff4SM-CG74bb67ktG0vP','1Uc06ktqeEtRtMflfiXbnTjrn-l1JM7SM','1nEDgmO4qb_PbFyk2HE3z0cH7sPWXbr-1','1-icHc3JdsCAF3izNcZrdKWIXTXiLm6JC','1ByK-GY6R7nVTZ6tRWEwyQJagpsyOXlI_','1FlGTv2vWXp6JqcsDUTV4mN9eH71iEet6','11q7GKUgwsAJMpV32qsviV_VKQZFvVmJU','14GsBS-qx9cKVCApfqXyHadMamiN-3iI4','13vsMc0KMJqaBoBcCm8ZBhRqqbI71UPAN','1qsuBvBQDOr5RfPgY9B-C3xgePLotBLD5','1TyJQEcX50fxaAL2qgPFW3oYLtT1UqHZH','15BFo5YSM4ycH-EwbScufL7LTuA8gLeYw','1sVH03Aimx1SUSjs3Tj9sruChgZSfvAk8','1pN70IbAm8EUu04uOYGdOutCpDx1UZOv2','1Pnv-uj466RgId4XOinkd8yBgWvIyTzzY','1jOhbxIYufsHtX6a0y5KCwbFHlYahylXx','1vMXn2tjHRF-HN5Sxc7EcPdfJMIqd05YA','1joqXtBiorYzkcOQPvYBWtJZXbvPEc2Cz','1onL7fz9Gq4GjIsDI691CnctHQQccbn8V','1jkiyYN0dXwQlsxmlNnlKDmfkBpwErX_b','1YXX-SJSDE_s9u8E5atLKI4cIMRpoqAit','1SaD4vOTe-Fdd2x_j5r8FXIvnJes4zKgs','1g0cajE_NiFcrJbCnUCWwKN-4GZF96ITf','1aIgHAx0Q8TQI8CAoWVELJwlpxtEimRaW','11fUfNnX8Shry-GXMEydE11oXxDkv6qhh','1SyTBf_lx2VNqf43llxW5QcBKPXJP4CrU','119sTkEz--MhCi8TIDQHUL84vJ6We_i4d','13yORx9_3iYXHUaOHzeF72Z5KBBor-AOJ','1nzotjvFbofsLPOuXwzYjsn1co4eNJGG4','1SGokt9UQ5t4fgRwjJC3Dpiz4vW6wpf-B','1_M6LCuhEeB_nT5U0AJC7vdsnIcHBNXH5','1_YRPZ35_fPotnlwT5Q_iq-lwQTlly_Iu','1OZFMk-xOC7O70362IVAca-zrelDuq2xm','1-5qpPQN_n3Ta13KXlxOdQZ2dWKc60pAD','1SQ_MWe4zWKsik8dB2CpNOrNRmLag9pGk','1o3czzA_XXVN8gl4Wpi_V_AIZtPoCI9r_','1_oW1SawagRr3uF_xxR2ID6PiG4jUtOE5','1gU76J4iFhD8dNx2L6WYCiRdD42BIZuB8','17XvkAw2ewDSu2kas1QL4gAUJ2M_ugyUf','1ZahQoOMP5-_UqSU6uMKqrlGqFApV8Pa-','16LG8GXK55ym_59_SlL35QlpZ1_tRK0NI','1_XqEyohlqV6gxRoWK79IJniOlsDWETYE','1uOADI001ak7jpkqq4Rumcv-3iuPKbInn','1D1dobZ90BO08r2FMrVDtP_AMIg4JY3CX','1FXbutPVYqDHvnJdKz-aq63sKpTKovlwr','1QCAFpB8NnxjFJIpjxvtRC0VZErmfLr07','1Da3WjFIJGkj-Xml2Fu6My9dbm3b_tBr2','14n-krfdZjfQCTerqz2lcCGCWzwbayXt6','1CBeFSaJc-iSkXgM_xKvscppK_tcIIV7l','1WkuXMZRvp59RiXcFxr34NYlsYhQTG0S2','1mmjkjm9NRe5BbQEi8_N_4ky6l0iHRizY','1unyHYP3pr0iUoQwCUwl5JPh5SU_YnXUC','19ZGGLZCgLSdkgUY-uI-CvIEG0vNV3Y28','1gBPrLbsO9FE8Wj6jMDt561J7QpSvF_ZN','1dqc6KSQf7PbIPjEJS0ndHJ7jVlK5gsAf'];
-    var N_FOTOS = FOTOS.length, N_AREA = 19;
-    var p3 = function(n){ return (n<10?'00':n<100?'0':'')+n; };
-    var villa = function(i){ return '../assets/images/villa-campolivar/villa-'+p3(i+1)+'.jpg'; };
+    var N_AREA = 19;
 
     var ag = document.getElementById('areaGallery');
     if(ag){ for(var z=0; z<N_AREA; z++){ var d=document.createElement('div'); d.className='area-gallery__item'; var im=document.createElement('img'); im.src='../assets/images/villa-campolivar/area-'+((z+1)<10?'0':'')+(z+1)+'.jpg'; im.alt='Omgeving van Campolivar '+(z+1); im.loading='lazy'; d.appendChild(im); ag.appendChild(d); } }
 
-    var cur=0, layerA=true, busy=false;
-    var A=document.getElementById('carA'), B=document.getElementById('carB');
-    var counter=document.getElementById('carCounter'), thumbs=document.getElementById('carThumbs');
-    if(!A) return;
-    for(var t=0; t<N_FOTOS; t++){ (function(idx){ var d=document.createElement('div'); d.className='carousel__thumb'+(idx===0?' is-active':''); var im=document.createElement('img'); im.src=villa(idx); im.alt='Foto '+(idx+1); im.loading='lazy'; d.appendChild(im); d.addEventListener('click',function(){ go(idx); }); thumbs.appendChild(d); })(t); }
-    function preload(i){ var im=new Image(); im.src=villa(i); }
-    function go(idx){ if(busy) return; var n=(idx+N_FOTOS)%N_FOTOS; if(n===cur && A.src) return; busy=true; cur=n; var inc=layerA?B:A, out=layerA?A:B; inc.src=villa(cur); inc.onload=function(){ inc.style.opacity='1'; out.style.opacity='0'; layerA=!layerA; busy=false; preload((cur+1)%N_FOTOS); preload((cur-1+N_FOTOS)%N_FOTOS); }; inc.onerror=function(){ busy=false; }; counter.textContent=(cur+1)+' / '+N_FOTOS; var ts=thumbs.querySelectorAll('.carousel__thumb'); ts.forEach(function(el,i){ el.classList.toggle('is-active', i===cur); }); if(ts[cur]) ts[cur].scrollIntoView({behavior:'smooth', block:'nearest', inline:'center'}); }
-    A.src=villa(0); counter.textContent='1 / '+N_FOTOS; if(N_FOTOS>1) preload(1);
-    document.getElementById('carPrev').addEventListener('click',function(){ go(cur-1); });
-    document.getElementById('carNext').addEventListener('click',function(){ go(cur+1); });
-    var stage=document.getElementById('carStage'), tx=0;
-    stage.addEventListener('touchstart',function(e){ tx=e.touches[0].clientX; },{passive:true});
-    stage.addEventListener('touchend',function(e){ var dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>40) go(dx<0?cur+1:cur-1); });
   })();
   </script>
 </body>
