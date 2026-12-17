@@ -116,6 +116,19 @@
     .zona-card .link-arrow{ color:var(--gold-ink); font-weight:600; }
     .zona-card:hover .link-arrow::after{ margin-left:.25rem; }
     .zona-card:focus-visible{ outline:2px solid var(--gold); outline-offset:3px; }
+    /* Tarjeta destacada "Ideas" */
+    .idea-feature{ display:grid; grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr); margin-top:3rem;
+      background:#fff; border:1px solid var(--cream); border-radius:12px; overflow:hidden;
+      text-decoration:none; color:inherit; transition:transform .25s ease, box-shadow .25s ease; }
+    .idea-feature:hover{ transform:translateY(-4px); box-shadow:0 22px 50px -34px rgba(26,26,24,0.55); }
+    .idea-feature__media{ min-height:220px; background:var(--sand); }
+    .idea-feature__media img{ width:100%; height:100%; object-fit:cover; display:block; }
+    .idea-feature__body{ padding:1.75rem 2rem; align-self:center; }
+    .idea-feature__body .zona-card__role{ color:var(--gold); font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; }
+    .idea-feature__body h3{ margin:.4rem 0 .6rem; }
+    .idea-feature__body p{ font-size:.98rem; margin:0 0 1.1rem; }
+    .idea-feature__body .link-arrow{ color:var(--gold-ink); font-weight:600; }
+    @media (max-width:640px){ .idea-feature{ grid-template-columns:1fr; } .idea-feature__media{ min-height:180px; } }
   </style>
 </head>
 
@@ -242,6 +255,19 @@
         </a>
       </div>
 
+      <!-- ARTÍCULO DESTACADO -->
+      <a class="idea-feature reveal" data-reveal href="el-modelo-hamptons-llega-a-campolivar.html">
+        <div class="idea-feature__media">
+          <img src="../assets/images/villa-campolivar/hero.jpg" alt="Villa de lujo con piscina iluminada al anochecer en Campolivar." loading="lazy">
+        </div>
+        <div class="idea-feature__body">
+          <span class="zona-card__role">Ideas · Mercado de lujo</span>
+          <h3>El modelo Hamptons llega a Campolivar</h3>
+          <p>El negocio de las villas de lujo «para entrar a vivir»: el comprador paga por tenerla acabada. Y empieza a pasar aquí.</p>
+          <span class="link-arrow">Leer el artículo</span>
+        </div>
+      </a>
+
       <!-- CTA -->
       <div class="section-head section-head--center" style="margin-top:3.5rem">
         <hr class="gold-line is-draw" data-reveal aria-hidden="true">
@@ -251,7 +277,6 @@
           <a class="btn btn--dark" href="properties.html">Ver Propiedades</a>
           <a class="btn btn--primary" href="presenta-tu-propiedad-en-la-zona-de-campolivar.html">Presenta tu Propiedad</a>
         </div>
-        <p class="reveal" data-reveal style="--reveal-delay:200ms; margin-top:1.5rem; text-align:center"><a class="link-arrow" href="el-modelo-hamptons-llega-a-campolivar.html">Lee: el modelo Hamptons llega a Campolivar</a></p>
       </div>
 
     </div>
