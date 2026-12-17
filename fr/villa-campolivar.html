@@ -423,7 +423,7 @@
   <script src="../js/main.js" defer></script>
   <script>
   (function(){
-    var N_AREA = 19;
+    var N_AREA = 18;
 
     var ag = document.getElementById('areaGallery');
     if(ag){ for(var z=0; z<N_AREA; z++){ var d=document.createElement('div'); d.className='area-gallery__item'; var im=document.createElement('img'); im.src='../assets/images/villa-campolivar/area-'+((z+1)<10?'0':'')+(z+1)+'.jpg'; im.alt='Environs de Campolivar '+(z+1); im.loading='lazy'; d.appendChild(im); ag.appendChild(d); } }
