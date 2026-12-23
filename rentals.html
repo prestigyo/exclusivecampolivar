@@ -7,6 +7,11 @@
   <title>Homes to Rent in Campolivar, Godella — Rentals | Alcalá Hills</title>
   <meta name="description" content="Homes to rent in the Campolivar area of Valencia (Godella, Rocafort). Currently featuring a 203 m² townhouse with community pool at €2,700/month.">
   <link rel="canonical" href="https://exclusivecampolivar.com/rentals.html">
+  <link rel="alternate" hreflang="en" href="https://exclusivecampolivar.com/rentals.html">
+  <link rel="alternate" hreflang="es" href="https://exclusivecampolivar.com/es/rentals.html">
+  <link rel="alternate" hreflang="fr" href="https://exclusivecampolivar.com/fr/rentals.html">
+  <link rel="alternate" hreflang="nl" href="https://exclusivecampolivar.com/nl/rentals.html">
+  <link rel="alternate" hreflang="x-default" href="https://exclusivecampolivar.com/rentals.html">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="Alcalá Hills">
 
@@ -48,12 +53,20 @@
         Alcalá Hills
         <span>Exclusive Campolivar</span>
       </a>
-      <ul class="nav__links">
-        <li><a href="neighbourhood.html">The Neighbourhood</a></li>
-        <li><a href="properties.html">Properties</a></li>
-        <li><a href="present-your-property-in-the-campolivar-area.html">Present Your Property</a></li>
-        <li><a href="present-your-property-in-the-campolivar-area.html#contact">Contact</a></li>
-      </ul>
+      <div class="nav__right">
+        <ul class="nav__links">
+          <li><a href="neighbourhood.html">The Neighbourhood</a></li>
+          <li><a href="properties.html">Properties</a></li>
+          <li><a href="present-your-property-in-the-campolivar-area.html">Present Your Property</a></li>
+          <li><a href="present-your-property-in-the-campolivar-area.html#contact">Contact</a></li>
+        </ul>
+        <div class="lang-switch">
+          <a class="is-active" href="rentals.html" aria-current="true">EN</a><span>/</span>
+          <a href="es/rentals.html">ES</a><span>/</span>
+          <a href="fr/rentals.html">FR</a><span>/</span>
+          <a href="nl/rentals.html">NL</a>
+        </div>
+      </div>
     </div>
   </nav>
 
@@ -118,6 +131,54 @@
       </div>
     </div>
   </main>
+
+  <!-- EVERGREEN · rent first, buy later -->
+  <section class="section bg-olive" id="alerta">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <hr class="gold-line is-draw" data-reveal aria-hidden="true" style="background:var(--gold-pale)">
+          <span class="eyebrow" style="color:var(--gold-pale)">Rent first, buy later</span>
+          <h2 class="reveal" data-reveal style="color:var(--white)">Get to know Campolivar and Godella by living here</h2>
+          <p class="reveal" data-reveal style="--reveal-delay:120ms; color:rgba(247,243,238,0.85); margin-top:1.25rem">Many of the people who end up buying here start by renting. A few months in Godella or Campolivar is the best way to choose your street, school and aspect before you commit — and to be here when the right home appears.</p>
+          <dl class="reveal" data-reveal style="--reveal-delay:160ms; margin:1.9rem 0 0; display:grid; gap:0.9rem">
+          <div style="display:flex; justify-content:space-between; gap:1rem; align-items:baseline; border-bottom:1px solid rgba(247,243,238,0.18); padding-bottom:0.7rem">
+            <dt style="color:var(--white)">Apartment or penthouse in Godella</dt>
+            <dd style="margin:0; color:var(--gold-pale); font-weight:500; white-space:nowrap">from ~€1,200/mo</dd>
+          </div>
+          <div style="display:flex; justify-content:space-between; gap:1rem; align-items:baseline; border-bottom:1px solid rgba(247,243,238,0.18); padding-bottom:0.7rem">
+            <dt style="color:var(--white)">Townhouse with community pool</dt>
+            <dd style="margin:0; color:var(--gold-pale); font-weight:500; white-space:nowrap">€2,000–3,000/mo</dd>
+          </div>
+          <div style="display:flex; justify-content:space-between; gap:1rem; align-items:baseline; border-bottom:1px solid rgba(247,243,238,0.18); padding-bottom:0.7rem">
+            <dt style="color:var(--white)">Detached villa with garden and pool</dt>
+            <dd style="margin:0; color:var(--gold-pale); font-weight:500; white-space:nowrap">from ~€3,500/mo</dd>
+          </div>
+          </dl>
+          <p class="reveal" data-reveal style="--reveal-delay:180ms; color:rgba(247,243,238,0.6); font-size:0.82rem; margin-top:1rem">Indicative ranges; they vary with season, condition and lease length.</p>
+        </div>
+        <form class="form reveal" data-reveal data-lead-form style="--reveal-delay:140ms">
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+          <input type="hidden" name="origen" value="Rental alert [EN]">
+          <div class="form__field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form__field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="form__field">
+            <label for="message">What are you looking for?</label>
+            <textarea id="message" name="message" placeholder="Area (Campolivar, Godella, Rocafort…), bedrooms, budget and rough dates." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--dark btn--block">Notify me privately</button>
+          <p class="form__status" data-form-status role="status" aria-live="polite"></p>
+          <p class="form__note">No spam. We'll only get in touch when something fits what you're after.</p>
+        </form>
+      </div>
+    </div>
+  </section>
 
   <footer class="footer">
     <div class="container footer__inner">
