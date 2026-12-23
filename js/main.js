@@ -294,15 +294,34 @@
     var banner = document.createElement("div");
     banner.className = "cookie-banner";
     banner.setAttribute("role", "dialog");
-    banner.setAttribute("aria-label", "Cookie consent");
+
+    // Localised copy by <html lang="..">; falls back to English.
+    var lang = (document.documentElement.getAttribute("lang") || "en").slice(0, 2).toLowerCase();
+    var COOKIE_I18N = {
+      en: { label: "Cookie consent",
+            text: "We use Google Analytics cookies to understand how visitors use this site. You can accept or decline — declining keeps the site fully usable.",
+            policy: "See our ", link: "Cookie Policy", accept: "Accept", decline: "Decline" },
+      es: { label: "Consentimiento de cookies",
+            text: "Usamos cookies de Google Analytics para entender cómo se usa este sitio. Puedes aceptarlas o rechazarlas; si las rechazas, el sitio sigue funcionando con normalidad.",
+            policy: "Consulta nuestra ", link: "Política de Cookies", accept: "Aceptar", decline: "Rechazar" },
+      fr: { label: "Consentement aux cookies",
+            text: "Nous utilisons des cookies Google Analytics pour comprendre comment les visiteurs utilisent ce site. Vous pouvez les accepter ou les refuser — le refus n'affecte en rien le site.",
+            policy: "Consultez notre ", link: "Politique relative aux cookies", accept: "Accepter", decline: "Refuser" },
+      nl: { label: "Cookietoestemming",
+            text: "We gebruiken Google Analytics-cookies om te begrijpen hoe bezoekers deze site gebruiken. U kunt ze accepteren of weigeren — weigeren houdt de site volledig bruikbaar.",
+            policy: "Lees ons ", link: "Cookiebeleid", accept: "Accepteren", decline: "Weigeren" }
+    };
+    var t = COOKIE_I18N[lang] || COOKIE_I18N.en;
+    var cookiesHref = (lang === "nl") ? "../cookies.html" : "cookies.html";
+
+    banner.setAttribute("aria-label", t.label);
     banner.setAttribute("aria-live", "polite");
     banner.innerHTML =
-      '<p>We use Google Analytics cookies to understand how visitors use this site. ' +
-      'You can accept or decline — declining keeps the site fully usable. ' +
-      'See our <a href="cookies.html">Cookie Policy</a>.</p>' +
+      '<p>' + t.text + ' ' + t.policy +
+      '<a href="' + cookiesHref + '">' + t.link + '</a>.</p>' +
       '<div class="cookie-banner__actions">' +
-      '<button type="button" class="btn btn--primary" data-cookie-accept>Accept</button>' +
-      '<button type="button" class="btn btn--outline" data-cookie-decline>Decline</button>' +
+      '<button type="button" class="btn btn--primary" data-cookie-accept>' + t.accept + '</button>' +
+      '<button type="button" class="btn btn--outline" data-cookie-decline>' + t.decline + '</button>' +
       '</div>';
     document.body.appendChild(banner);
 
